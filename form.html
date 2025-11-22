@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .form {
+            background-color: #e1fab4;
+            font-family: "Josefin Sans", sans-serif;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 20px;
+            width: 400px;
+        }
+
+        #form-heading {
+            display: flex;
+            justify-content: center;
+        }
+
+        label {
+            font-size: 17px;
+            color: #253a1d; 
+        }
+
+        .input-field input {
+            width: 300px;
+            height: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            padding-left: 10px;
+            border: 1px solid;
+            font-size: 15.5px;
+        }
+
+        .button {
+            display: flex;
+            justify-content: center;
+        }
+
+        .button input {
+            background-color: #7bb610;
+            padding: 10px;
+            width: 350px;
+            height: 45px;
+            border: none;
+            border-radius: 10px;
+            font-size: 14.5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.6s;
+        }
+
+        .button input:hover {
+            background-color: #a7db46;
+        }
+
+        .agreement span {
+            padding-left: 8px;
+        }
+
+        span input {
+            margin-left: 30px;
+            margin-bottom: 30px;
+        }
+
+        
+
+        
+
+        
+    </style>
+</head>
+<body>
+    <form action="">
+        <div class="form">
+            <h1 id="form-heading">Registration form</h1>
+            <br>
+            <label for="fullname">Fullname</label>
+            <div class="input-field">
+                <input type="text" name="fullname" id="fullname" required>
+            </div>
+            <!-- <br> -->
+             <label for="gender">Gender:</label>
+             <br>
+             <input type="radio" name="gender" value="Male" required>Male
+             <span><input type="radio" name="gender" value="Female" required>Female</span>
+            <br>
+            <label for="date-of-birth">Date of Birth</label>
+            <div class="input-field">
+                <input type="date" name="date-of-birth" id="date-of-birth" required>
+            </div>
+            <!-- <br>          -->
+            <label for="email">Email</label>
+            <div class="input-field">
+                <input type="email" name="email" id="email" required>
+            </div>
+            <!-- <br> -->
+            <label for="contact">Contact</label>
+            <div class="input-field">
+                <input type="number" name="contact" id="contact" required>
+            </div>
+            <!-- <br> -->
+            <label for="country">Select Country</label>
+            <div class="input-field">
+                <input type="text" name="country" list="country">
+            </div>
+            <datalist id="country">
+                <option value="Brazil">Brazil</option>
+                <option value="Nigeria">Nigeria</option>
+                <option value="USA">USA</option>
+                <option value="Greece">Greece</option>
+                <option value="Canada">Canada</option>
+                <option value="Russia">Russia</option>
+                <option value="Ukraine">Ukraine</option>
+                <option value="Germany">Germany</option>
+                <option value="Spain">Spain</option>
+                <option value="South Africa">South Africa</option>
+                <option value="UK">UK</option>
+                <option value="Ghana">Ghana</option>
+                <option value="Kenya">Kenya</option>
+                <option value="Egypt">Egypt</option>
+                <option value="Saudi Arabia">Saudi Arabia</option>
+                <option value="Norway">Norway</option>
+                <option value="Sweden">Sweden</option>
+                <option value="Ethiopia">Ethiopia</option>
+                <option value="Netherlands">Netherlands</option>
+            </datalist>
+            <br><br>
+            <div class="agreement">
+                <input type="checkbox" value="agreed" required><span>I agree that the information I've provided is accurate.</span>
+            </div>
+            <br><br>
+            <div class="button">
+                <input type="submit" value="Submit form">
+            </div>
+        </div>
+    </form>
+    
+</body>
+</html>
